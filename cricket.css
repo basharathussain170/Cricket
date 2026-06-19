@@ -1,0 +1,50 @@
+body{
+    text-align: center;
+    background-color: wheat;
+}
+.heading{
+    
+    color: rgb(154, 4, 4);
+    text-shadow: 3px 2px rgb(88, 87, 87);
+}
+.choice-button{
+    height: 150px;
+    width: 150px;
+    border: none;
+    margin: 10px;
+    /* background-color: red; */
+    border-radius: 10px;
+    cursor: pointer;
+}
+.choice-image{
+    height: 150px;
+    width: 150px;
+    border-radius: 10px;
+    
+}
+.choice-button:hover{
+    box-shadow: 13px 13px  rgb(89, 89, 89);
+    /* opacity: 0.5; */
+}
+.choice-button:active{
+    opacity: 0.5;
+}
+.reset-button{
+
+    margin-top: 40px;
+    height: 30px;
+    width: 70px;
+    border-radius: 7px;
+    border: none;
+    color: white;
+    background-color: rgb(142, 6, 6);
+    font-size: large;
+    cursor: pointer;
+   font-family:Arial, Helvetica, sans-serif ;
+}
+.reset-button:hover{
+    background-color: grey;
+    border: 2px solid black;
+    color: black;
+    box-shadow: 2px 3px rgb(108, 106, 106);
+}
